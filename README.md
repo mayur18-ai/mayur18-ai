@@ -18,6 +18,12 @@ With **968 reviews**, LightGBM caught **271 fraud cases** against 248 for logist
 
 I ran SplitGuard locally on **903,157 synthetic applications** from Review Queue. The tuning, calibration and validation splits all passed checks for shared IDs, matching feature fingerprints and time order.
 
+**[Install from PyPI](https://pypi.org/project/mayur-splitguard/)** with Python 3.11 or newer
+
+```sh
+python -m pip install mayur-splitguard
+```
+
 **[Reproduce a leak and fix it](https://github.com/mayur18-ai/splitguard#reproduce-a-leak)** · [Use the Python API](https://github.com/mayur18-ai/splitguard#python-api) · [View CI checks](https://github.com/mayur18-ai/splitguard/actions/workflows/checks.yml)
 
 ## [Evidence Bench](https://github.com/mayur18-ai/evidence-bench)
