@@ -1,16 +1,24 @@
 # Mayur Patil
 
-I study computer science and data science, and I build tools for exploring how machine learning models behave. My current focus is search quality. When a model moves a paper up the results list, which paper gets pushed down?
+I’m a computer science student specializing in data science. I build tools that let people inspect ranking decisions, from the bank application flagged for review to the research paper that dropped out of the top ten.
 
 [Portfolio](https://mayur-portfolio-c9zm.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mayur1007/) · [Hugging Face](https://huggingface.co/mayur10)
 
+## [Review Queue](https://github.com/mayur18-ai/review-queue)
+
+**Which applications should a fraud team review if it can check only 1%?** I trained LightGBM and logistic regression on synthetic bank applications, then tested both on a later month.
+
+With **968 reviews**, LightGBM caught **271 fraud cases** against 248 for logistic regression. It still missed 1,157. The dashboard lets you change the review budget, trace a false alarm with TreeSHAP and compare error rates by age group.
+
+**[Take the one-minute tour](https://mayur18-ai.github.io/review-queue/tour.html)** · [Open the dashboard](https://mayur18-ai.github.io/review-queue/) · [View the code](https://github.com/mayur18-ai/review-queue)
+
 ## [Evidence Bench](https://github.com/mayur18-ai/evidence-bench)
 
-I built a search lab that compares keyword and semantic search across **5,183 scientific abstracts**. You can run a query in your browser, compare rankings side by side and open the original abstracts.
+**When does combining two search methods make results worse?** I built a search lab to compare keyword and semantic rankings across **5,183 scientific abstracts**.
 
 On 809 SciFact development queries, combining the rankings improved the average score (nDCG@10) from **0.6701 to 0.6942** over keyword search alone. It also made 93 queries worse. Open **Miss #317** to see a relevant paper drop from first place out of the top ten.
 
-**[Try the benchmark](https://mayur18-ai.github.io/evidence-bench/)** · [Search the papers](https://mayur18-ai.github.io/evidence-bench/#search) · [Read the experiment](https://github.com/mayur18-ai/evidence-bench#does-reranking-help)
+**[Try the benchmark](https://mayur18-ai.github.io/evidence-bench/)** · [Search the papers](https://mayur18-ai.github.io/evidence-bench/#search) · [Read the experiment](https://github.com/mayur18-ai/evidence-bench#does-reranking-help) · [View the code](https://github.com/mayur18-ai/evidence-bench)
 
 ## More projects
 
