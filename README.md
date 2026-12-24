@@ -1,8 +1,16 @@
 # Mayur Patil
 
-I’m a computer science student specializing in data science. I build tools to investigate how models make decisions, where search rankings go wrong and whether test data has leaked into training.
+I’m a computer science student specializing in data science. I build tools that help people investigate missed defects, review fraud alerts, check for data leakage and compare search results.
 
 [Portfolio](https://mayur-portfolio-c9zm.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mayur1007/) · [Hugging Face](https://huggingface.co/mayur10)
+
+## [Defect Atlas](https://github.com/mayur18-ai/defect-atlas)
+
+**Can a model spot a chipped bottle rim after seeing only intact bottles?** I built a browser app that compares two anomaly detectors. Drop in a photo and rotate a 3D heatmap to see which regions each model flagged. Your photo stays on your device.
+
+Across **1,725 test images** from 15 MVTec AD categories, PatchCore raised defect recall from **60.3% to 78.5%**. It caught 284 defects the baseline missed, lost 55 earlier detections and raised five more false alarms.
+
+**[Try a sample batch](https://mayur18-ai.github.io/defect-atlas/)** · [Explore the missed defects](https://mayur18-ai.github.io/defect-atlas/lab/) · [Run it with Docker](https://github.com/mayur18-ai/defect-atlas#run-live-inspection-with-docker)
 
 ## [Review Queue](https://github.com/mayur18-ai/review-queue)
 
